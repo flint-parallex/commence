@@ -17,6 +17,8 @@ Write for that reader, not for the team that built the data. If a sentence only 
 
 All three use the same inputs, accuracy rule and shared-template rule below, and they're written in the same voice: what the reader gets out of the product, not how it was built.
 
+For all three, read `references/presentation.md` before formatting the page. It covers layout, color and how to lead the reader's eye to the Databricks call to action.
+
 ## Gather inputs first
 
 The page should be about the business, and everything it says should be true. Before writing, collect:
@@ -70,8 +72,9 @@ Read the page as a new colleague who has never heard of the product. Then report
 2. **Would they click through?** Is Databricks/Genie the obvious next step, with working links and example questions? This matters most.
 3. **Accuracy.** Flag any product claim not backed by the canvas, product team or Databricks. If Databricks is connected, check coverage, names and links against it.
 4. **Template fit.** Does the page follow the shared template? If not, either bring it back in line or propose a template change for all products.
-5. **What to cut or move.** Sentences that serve builders, not customers, and whether each should be cut or moved to Databricks.
-6. **Top 3 fixes**, in priority order, with suggested rewrites.
+5. **Presentation.** Use the review checks in `references/presentation.md`: does the eye land on the value first and end on Start exploring?
+6. **What to cut or move.** Sentences that serve builders, not customers, and whether each should be cut or moved to Databricks.
+7. **Top 3 fixes**, in priority order, with suggested rewrites.
 
 Keep the review shorter than the page.
 
