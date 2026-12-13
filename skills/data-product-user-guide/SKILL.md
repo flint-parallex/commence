@@ -23,16 +23,17 @@ For all three, read `references/presentation.md` before formatting the page. It 
 
 The page should be about the business, and everything it says should be true. Before writing, collect:
 
-1. **Product canvas.** Ask for it, or look for it in Notion/Confluence. Use it for the product's purpose, target users, use cases and value. If there isn't one, ask the product owner the canvas questions: who is it for, what decisions does it support, what's in it, what should they do next.
+1. **Product canvas.** Ask for it, or look for it in Notion/Confluence. Use it for the product's purpose, target users, use cases and value. If there isn't one (common for a net-new product), draft a short canvas from the source spec and business research below: who it's for, what decisions it supports, what's in it, why it matters. Show it to the user to confirm before writing the page.
 2. **Business research.** Search the web for how the industry uses this kind of data (e.g. how asset managers and ETF teams use 13F) and what similar vendor products offer. Use this to sharpen the use cases and wording, not to make claims about our data.
-3. **Databricks.** If a Databricks connection is available, use it to ground the page in the real data:
+3. **Source spec.** For data from an outside source such as the SEC, read the official spec: the form instructions (e.g. Schedule 13D/13G) and the EDGAR technical specs. Use it for what the raw data contains: who files, which fields, when and why a filing is triggered, how often. Label anything from it as describing the data *as filed, before our business rules*, so readers don't take it for the cleaned product.
+4. **Databricks.** If a Databricks connection is available, use it to ground the page in the real data:
    - Read table and column descriptions in Unity Catalog to name the entities and how they join.
    - Check coverage (date range, number of filers or securities) and refresh schedule with light queries.
    - Find the Genie space, dashboard and table URLs, and confirm each one exists.
    - Where possible, run the example Genie questions so the page only suggests ones that work.
-   If there's no connection, ask the product team for these facts and links.
+   If there's no connection, ask the product team for these facts and links. For a net-new product with no tables yet, leave out what doesn't exist; "Start exploring" can wait until something is live.
 
-Accuracy rule: every claim about *our* product must trace back to the canvas, the product team or Databricks. Industry research can explain why something matters, but it can't describe what we have. List anything you couldn't verify at the end of the draft, under "To confirm."
+Accuracy rule: every claim about *our* product must trace back to the confirmed canvas, the source spec, the product team or Databricks. Industry research can explain why something matters, but it can't describe what we have. List anything you couldn't verify at the end of the draft, under "To confirm."
 
 ## What the reader should walk away knowing
 
@@ -70,7 +71,7 @@ Read the page as a new colleague who has never heard of the product. Then report
 
 1. **The 2-minute test.** Could they answer each of the five points? Mark each yes / partly / no and give one reason.
 2. **Would they click through?** Is Databricks/Genie the obvious next step, with working links and example questions? This matters most.
-3. **Accuracy.** Flag any product claim not backed by the canvas, product team or Databricks. If Databricks is connected, check coverage, names and links against it.
+3. **Accuracy.** Flag any product claim not backed by the canvas, source spec, product team or Databricks. If Databricks is connected, check coverage, names and links against it.
 4. **Template fit.** Does the page follow the shared template? If not, either bring it back in line or propose a template change for all products.
 5. **Presentation.** Use the review checks in `references/presentation.md`: does the eye land on the value first and end on Start exploring?
 6. **What to cut or move.** Sentences that serve builders, not customers, and whether each should be cut or moved to Databricks.
